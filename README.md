@@ -24,6 +24,9 @@ All client, adviser and company information used in this project is fictional.
 - [Suggested changes to the existing proposal tool](#suggested-changes-to-the-existing-proposal-tool)
 - [Testing](#testing)
 
+## DEMO VIDEO
+https://drive.google.com/file/d/1AMZbPYzKHu9MN9lKtpZ0sI6jK5bV_kuA/view?usp=sharing
+
 ## Problem statement
 
 Portfolio Managers already have a proposal tool that works once its fields are complete. The slow and error-prone part happens before that: translating free-text meeting notes into the tool's structured fields and narrative sections.
